@@ -49,7 +49,7 @@ MOAC相关文档
 
     7.7 [Backup模块介绍](7.7、Backup模块介绍)
 
-    7.8 [代理vnode节点VNODE-PROXY介绍](7.8、代理vnode节点(VNODE-PROXY)介绍)
+    7.8 [代理vnode节点VNODE-PROXY介绍](7.8、代理vnode节点（VNODE-PROXY）介绍)
 
     7.9 [子链参与者的付出，奖励与惩罚](7.9、子链参与者的付出，奖励与惩罚)
 
