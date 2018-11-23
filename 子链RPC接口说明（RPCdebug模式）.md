@@ -116,13 +116,13 @@ result： 返回结果
 SubChainAddr： 子链控制合约地址
 
 result： 返回结果
-   Sender： 部署账号
-   ScsList： 参与的矿工地址
-   Balance： 子链控制合约MOAC余额
-   BondLimit： 合约参与所需押金（sha）
-   BlockReward： 矿工块奖励（sha）
-   TxReward： 矿工打包交易奖励（sha）
-   ViaReward： 主节点收益账号奖励（sha）  
+* Sender： 部署账号
+* ScsList： 参与的矿工地址
+* Balance： 子链控制合约MOAC余额
+* BondLimit： 合约参与所需押金（sha）
+* BlockReward： 矿工块奖励（sha）
+* TxReward： 矿工打包交易奖励（sha）
+* ViaReward： 主节点收益账号奖励（sha）  
 
 
 
