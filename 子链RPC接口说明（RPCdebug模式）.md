@@ -13,19 +13,22 @@
 注：图中隐去的是scs启动时的--rpcaddr和--rpcport，最后需要加上/rpc
 
 
+
 ### RPC接口1：获取子链矿工地址
 ![rpc_getscsid](image/rpc_getscsid.png)
 
 result：矿工地址
 
 
+
 ### RPC接口2：获取子链账号Nonce
-![rpc_getnonce](image/rpc_nonce.png)
+![rpc_getnonce](image/rpc_getnonce.png)
 
 Sender：子链账号
 SubChainAddr： 子链控制合约地址
 
 result：子链账号Nonce
+
 
 
 ### RPC接口3：获取当前子链合约状态
@@ -38,12 +41,14 @@ SubChainAddr： 子链控制合约地址
 result： 0 -- 没有部署； 1 -- 已经部署
 
 
+
 ### RPC接口4： 获取子链区块高度
 ![rpc_getblocknumber](image/rpc_getblocknumber.png)
 
 SubChainAddr： 子链控制合约地址
 
 result： 子链区块高度
+
 
 
 ### RPC接口5： 获取子链某一区块信息
@@ -57,6 +62,7 @@ Header： 区块头信息
 Transactions： 交易信息
 
 
+
 ### RPC接口5： 获取子链某个连续区间区块信息
 ![rpc_getblocks](image/rpc_getblocks.png)
 
@@ -68,6 +74,7 @@ Header： 区块头信息
 Transactions： 交易信息
 
 
+
 ### RPC接口6： 获取子链某个账户的余额
 ![rpc_getbalance](image/rpc_getbalance.png)
 
@@ -75,6 +82,7 @@ SubChainAddr： 子链控制合约地址
 Sender：子链账号
 
 result： 账号余额
+
 
 
 ### RPC接口7-1： 设置子链合约ABI
@@ -87,6 +95,7 @@ Data： 子链合约abi数据
 
 result： success
 
+
 ### RPC接口7-2： 获取子链合约中的方法的返回值
 第一次调用此接口前需要先调用7-1
 ![rpc_anycall](image/rpc_anycall.png)
@@ -98,10 +107,11 @@ Params： 【0】 -- 子链合约方法名， 【1+】 -- 方法参数
 result： 返回结果
 
 
+
 ### RPC接口8： 获取子链控制合约基本信息
 注意，此接口为子链控制合约的信息
 ![rpc_getsubchainbase](image/rpc_getsubchainbase.png)
-![rpc_getsubchainbaseresponse](image/rpc_getsubchainbaseresponse.png)
+![rpc_getsubchainbaseresponse](image/rpc_getsubchainbasereponse.png)
 
 SubChainAddr： 子链控制合约地址
 
